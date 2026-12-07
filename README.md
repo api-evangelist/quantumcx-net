@@ -1,4 +1,4 @@
-# quantumcx-net
+# Quantum CX
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,13 +64,17 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-QuantumCX Net is a technology provider that appears in the API Evangelist harvest backlog. The company’s public website currently returns a Deployment Paused page, indicating that the service is temporarily unavailable. No further information about its products, services, or API offerings is publicly accessible at this time. This placeholder entry records the known existence of the provider while awaiting the restoration of its online presence and the publication of detailed documentation.
+Quantum CX — AI-first software company building proprietary software products, custom applications and intelligent automation systems. The company offers a suite of AI-driven solutions, including the JARVIS platform, and serves enterprise clients with advanced automation, analytics, and integration capabilities. Their public site provides product details, service offerings, and contact information, reflecting an active business presence.
 
 **Areas:** Company · API · Technology · Provider · Placeholder
 
-## quantumcx-net on APIs.io
+## Quantum CX on APIs.io
 
-Everything profiled for quantumcx-net is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/quantumcx-net/](https://apis.io/providers/quantumcx-net/)** — or go straight to one of the APIs or properties below.
+Everything profiled for Quantum CX is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/quantumcx-net/](https://apis.io/providers/quantumcx-net/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Quantum CX API](https://apis.io/apis/quantumcx-net/quantum-cx-api/) — API information for Quantum CX is not publicly documented; the provider's website lists products and services but no machine‑readable API specification.
 
 ### Published properties
 
@@ -80,26 +84,28 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [quantumcx-net Domain Security](https://apis.io/security/quantumcx-net/quantumcx-net-domain-security/)
+- [Quantum CX Domain Security](https://apis.io/security/quantumcx-net/quantumcx-net-domain-security/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://quantumcx.net)
+- [Website](https://www.quantumcx.net/)
+- [Terms of service](https://www.quantumcx.net/terms/)
+- [Privacy policy](https://www.quantumcx.net/privacy/)
 
 ## API Evangelist rating
 
-**Kin Score 3.1** — minimal · rubric 0.27.0 · scored 2026-12-06
+**Kin Score 9.7** — minimal · rubric 0.27.0 · scored 2026-12-07
 
 | Facet | Score |
 |---|---|
-| Discoverability | 44.6 |
+| Discoverability | 57.1 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 0.0 |
-| Access clarity | 0.0 |
+| Access clarity | 21.1 |
 
 **Agent readiness 0.0** — human-only
 
@@ -128,7 +134,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
 
-**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 13.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/quantumcx-net/](https://apis.io/providers/quantumcx-net/).
 
@@ -136,7 +142,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for quantumcx-net: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Quantum CX: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
